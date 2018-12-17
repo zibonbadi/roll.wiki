@@ -1,7 +1,8 @@
 # Welcome to the roll wiki!
 
 ## Using roll
-[[>Install roll|Installation]]
+- [[>Install roll|Installation]]
+- [[The command line|Roll]]
 
 ## Roll specifications:
 - [[Architecture]]
