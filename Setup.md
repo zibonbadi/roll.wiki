@@ -1,9 +1,13 @@
 #Installation
 
 ## Installing the binary
-| |Windows |Linux |Mac -
-|roll |bin/roll.exe |nothing -
-|libroll |bin/libroll.dll |nothing -
+
+What you need to download:
+
+| |Windows |Linux |Mac
+| --- | --- | --- | ---
+|roll |bin/roll.exe |bin/roll |nothing
+|libroll |bin/libroll.dll |bin/libroll.so |nothing
 
 ## Installing from source
 First of all: Clone the source code using Git/ Download from Github.
