@@ -14,6 +14,6 @@ An operator is a mathematical symbol that defines an arithmetic action involving
 |7 			|\|	|Bitwise OR	|Binary	|Left-to-right 
 |8 			|^	|Bitwise XOR	|Binary	|Left-to-right 
 |1 			|!	|Bitwise NOT	|Unary	|Right-to-left 
-|5 			|<	|Bitshift Left	|Binary	|Left-to-right 
-|5 			|>	|Bithift Right	|Binary	|Left-to-right 
+|5 			|<	|Bit shift Left	|Binary	|Left-to-right 
+|5 			|>	|Bit shift Right	|Binary	|Left-to-right 
 |1 			|a	|Absolute	|Unary	|Right-to-left 
