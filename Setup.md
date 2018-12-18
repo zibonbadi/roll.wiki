@@ -13,8 +13,8 @@ What you need to download:
 First of all: Clone the source code using Git/ Download from Github.
 ### Windows
 Depending on your compiler, your antivirus' heuristics analysis might give a false positive. In that case, disable it during this process. 
-#### Using MinGW
-1. \>install MinGW
+#### Using [MinGW]( http://mingw.org/ )
+1. Install MinGW (duh!)
 2. Navigate to the "roll/libroll" folder within MinGW
 3. Run the first 3 commands within "mingw-build.txt" through MinGW
 4. Go back to the "roll" folder
