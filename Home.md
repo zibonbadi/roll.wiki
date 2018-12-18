@@ -2,7 +2,7 @@
 
 ## Using roll
 [[> Install roll|Setup]]
-- [[The command line|Roll]]
+[[The command line|Roll]]
 
 ## Roll specifications:
 - [[Architecture]]
