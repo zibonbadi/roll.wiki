@@ -29,8 +29,10 @@ These Operators do not change existing values on the number stack, but rather ad
 
 |Precedence Rank	|Symbol	|Function	|Type	|Associativity
 |---|---|---|---|---|
-|6 			|=	|CMP	|Binary	|Left-to-right 
-|6 			|!=	|n->0/0->1	|Binary	|Left-to-right 
+|11 			|?	|IF	|Unary	|Right-to-left 
+|11 			|:	|NOP/ENDIF	|Nonary	|Right-to-left 
+|7			|=	|CMP	|Binary	|Left-to-right 
+|7 			|!=	|n->0/0->1	|Binary	|Left-to-right 
 |6 			|>=	|Above or Equal	|Binary	|Left-to-right 
 |6 			|<=	|Below or Equal	|Binary	|Left-to-right 
 ### Bitwise
