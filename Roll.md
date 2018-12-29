@@ -14,7 +14,9 @@ To make a calculation type
 for example:
 > roll "1 d 20 + 2"
 
-rolls 1d20 and adds 2 to the result.
+rolls 1d20 and adds 2 to the result.\
+****Note:**** Any operator, number or bracket has to be separated using either a blank space, a comma, a semicolon
+or a newline character.
 
 Type "roll -h" for help.
 ### Flags
