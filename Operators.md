@@ -1,7 +1,7 @@
 # Operators
 An operator is a mathematical symbol that defines an arithmetic action involving one or more numbers.
 ## Roll's operators
-With the release of ver. 0.7 "The Troll Update", libroll introduced an Assembly-Like Instruction system including Stack manipulation functions, making rolling dice Turing complete. 
+With the release of ver. 0.7 "The Troll Update", libroll introduced an Assembly-Like Instruction system including Stack manipulation functions, making rolling dice [Turing complete](https://en.wikipedia.org/wiki/Turing_completeness). 
 ### Arithmetic & Rolling
 |Precedence Rank	|Symbol	|Function	|Type	|Associativity
 |---|---|---|---|---|
