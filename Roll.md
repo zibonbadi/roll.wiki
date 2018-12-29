@@ -12,7 +12,7 @@ To make a calculation type
 > roll "\[Your equation\]"
 
 for example:
-> roll "1d20+2"
+> roll "1 d 20 + 2"
 
 rolls 1d20 and adds 2 to the result.
 
