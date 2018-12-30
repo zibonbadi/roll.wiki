@@ -27,6 +27,5 @@ Type "roll -h" for help.
 |"-i" | Solve Infix equation (default)
 |"-p" | Solve equation in [Reverse polish notation]( https://en.wikipedia.org/wiki/Reverse_Polish_notation/ )
 |"-t" | Translate equation infix -> RPN
-|"-v" | List all possible flags
-
+|"-v" | Verbose output (ineffective on Windows; always on)
 To find out what equations to pass into libroll, see the [full list of supported operators.](Operators)
