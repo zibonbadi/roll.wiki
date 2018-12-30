@@ -7,6 +7,6 @@
 ## Roll specifications:
 - [[Architecture]]
 - [[Operators]]
-- ### [[Libroll]]
-- [[Proll]]
-- [[Iroll]]
+- ### [[libroll]]
+  - [proll](libroll#proll)
+  - [iroll](libroll#iroll)
