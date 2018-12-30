@@ -3,7 +3,7 @@
 roll is the command line frontend of libroll. \
 It simultaneously serves two purposes:
 1. A simple example program for possible integration of libroll by passing input into different components of the library
-2. An easy-to-use random number generator tailored to the needs of tabletop gaming enthusiasts ( and mathematicians ).
+2. An easy-to-use random number generator tailored to the needs of tabletop gaming enthusiasts ( and other nerds).
 
 ## Using roll
 
