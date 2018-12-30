@@ -4,7 +4,7 @@
 [[> Install roll|Setup]] \
 [[The command line|Roll]]
 
-## Roll specifications:
+## Roll documentation:
 - [[Architecture]]
 - [[Operators]]
 - ### [[libroll]]
