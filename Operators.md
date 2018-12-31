@@ -1,8 +1,9 @@
 # Operators
 An operator is a mathematical symbol that defines an arithmetic action involving one or more numbers.
 ## Roll's operators
-With the release of ver. 0.7 "The Troll Update", libroll introduced an Assembly-Like Instruction system including Stack manipulation functions, making rolling dice [Turing complete](https://en.wikipedia.org/wiki/Turing_completeness). 
-### Arithmetic & Rolling
+With the release of v0.7 "The Troll Update", libroll introduced an Assembly-Like Instruction system including Stack manipulation functions, making rolling dice [Turing complete](https://en.wikipedia.org/wiki/Turing_completeness). 
+
+### Arithmetic
 |Precedence Rank	|Symbol	|Function	|Type	|Associativity
 |---|---|---|---|---|
 |4 			|+	|Addition	|Binary	|Left-to-right 
@@ -10,8 +11,26 @@ With the release of ver. 0.7 "The Troll Update", libroll introduced an Assembly-
 |3 			|*	|Multiplication	|Binary	|Left-to-right 
 |3 			|/	|Division	|Binary	|Left-to-right 
 |3 			|%	|Euclidean Modulus	|Binary	|Left-to-right 
-|3 			|d	|Roll		|Binary	|Right-to-left 
-|3 			|d!	|Explosion roll	|Binary	|Right-to-left 
+|3 			|d	|Roll		|Binary	|Right-to-left
+
+### Rolling
+libroll v0.8 introduced a reworked rolling operator subsystem. Now the user can specify the nature of any given roll by passing flags along the "d" operator. \
+These flags are as follows:
+
+|Symbol	|Function
+|---|---
+|d	|Root symbol; mandatory
+|l	|push the lowest die on top of the result
+|h	|push the highest die on top of the result
+|-	|combined with 'l'/'h', removes lowest/highest die from the calculation
+|/	|don't return the sum of a roll, but the average
+|+	|push the roll's sum on top of the average
+|!	|explosion roll
+
+For example:
+> roll "5 d-l/ 12"
+
+rolls 5d12, removes the lowest rolling die and returns the average of the roll.
 
 ### Instructions
 Although these Operators are implemented into iroll 0.7; \
